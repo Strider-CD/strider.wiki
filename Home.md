@@ -1,1 +1,4 @@
-Welcome to the strider wiki!
+## Topics of discussion
+
+- [Phases](Phases)
+- [Plugin Ordering](Plugin-Ordering)
