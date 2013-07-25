@@ -1,0 +1,23 @@
+default
+-------
+
+detection rules
+  presence of ``package.json``
+
+prepare command
+  ``npm install``
+
+test command
+  ``npm test``
+ 
+strider-python
+--------------
+
+detection rules
+  presence of ``requirements.txt``
+
+prepare command
+  ``pip install``
+
+test command
+  ``./setup.py test``
