@@ -1,3 +1,5 @@
+If your project matches the detection rules of a plugin, the associated commands are run. If no plugins are matched, then nothing is run, and the build fails.
+
 default
 -------
 
