@@ -22,6 +22,11 @@ Global settings: currently we only support ENV variables. I lean more towards a 
     - to "whitelist" a user, can make a comment saying "[strider] Should I test this PR (and whitelist this contributor)?"
     - and then a owning user can reply either by saying "test" or "test and whitelist". If they don't say anything, then nothing happens.
 
+### heroku
+- global config; API key for the user (or OAuth token)
+- per-repo config; app destination
+- deploy phase "git push heroku"
+
 ### python
 - perhaps as part of "env setup", install & augment the PATH for the specified version of python.
 - run "pip install" for phase "dependancies"
