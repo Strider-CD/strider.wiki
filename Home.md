@@ -1,5 +1,5 @@
 ## Topics of discussion
 
-- [Phases](Phases)
-- [Plugin Ordering](Plugin-Ordering)
-- [Plugin needs and examples](Plugin-needs-and-examples)
+- [Phases](wiki/Phases)
+- [Plugin Ordering](wiki/Plugin-Ordering)
+- [Plugin needs and examples](wiki/Plugin-needs-and-examples)
