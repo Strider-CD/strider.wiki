@@ -1,4 +1,6 @@
-## Topics of discussion
+#### [List of Plugins](wiki/List-of-Plugins)
+
+### Topics of discussion
 
 - [Phases](wiki/Phases)
 - [Plugin Ordering](wiki/Plugin-Ordering)
