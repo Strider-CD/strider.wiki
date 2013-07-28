@@ -1,4 +1,5 @@
 #### [List of Plugins](wiki/List-of-Plugins)
+#### [Screenshots](wiki/Screenshots)
 
 ### Topics of discussion
 
