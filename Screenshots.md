@@ -1,10 +1,10 @@
-- [Project Dashboard](#project-dashboard)
-- [Build Page](#build-page)
-- [TTY Colors](#tty-colors)
-- [Responsive](#responsive)
-  - [Tablet Dashboard](#tablet-dashboard)
-  - [Phone Dashboard](#phone-dashboard)
-  - [Phone Build Page](#phone-build-page)
+- [Project Dashboard](Screenshots#project-dashboard)
+- [Build Page](Screenshots#build-page)
+- [TTY Colors](Screenshots#tty-colors)
+- [Responsive](Screenshots#responsive)
+  - [Tablet Dashboard](Screenshots#tablet-dashboard)
+  - [Phone Dashboard](Screenshots#phone-dashboard)
+  - [Phone Build Page](Screenshots#phone-build-page)
 
 ### Project Dashboard
 ![Project Dashboard](/Strider-CD/strider/raw/master/docs/screenshots/dashboard.jpg)
