@@ -1,6 +1,6 @@
 disclaimer: contents of this page represent the opinions of @jaredly, and have largely yet to be tested and may be half-baked. Please discuss + modify as you see fit.
 
-All per-repo settings should be configurable through a `.strider.yml` config file (the name/format of the file is negotiable) in the repo or through the UI, stored in the DB. DB takes precedence over file config.
+All per-repo settings should be configurable through a `.strider.json` config file (the name/format of the file is negotiable) in the repo or through the UI, stored in the DB. DB takes precedence over file config.
 
 Global settings: currently we only support ENV variables. I lean more towards a file-based approach as things get complicated, because having >10 ENV variables just seems unwieldy to me (also, the ability to easily copy/modify/own your config seems like a plus).
 
@@ -47,7 +47,7 @@ Global settings: currently we only support ENV variables. I lean more towards a 
 - ? but what if we only know to install phantomjs after we've cloned the repo (because of a config file)?
 Same could well go for a "nodejs" or "python" plugin, that wants ideally to have the binary installation be part of the "environment setup" phase (so it could be committed by docker, for instance).
 
-**possible solution:** grab the `.strider.yml` just using the github [contents api](http://developer.github.com/v3/repos/contents/), parse it, and then proceed from there. I actually quite like this idea. This would allow for some pretty great performance gains on the docker side of things, and for any other plugins that need to be "pre-clone".
+**possible solution:** grab the `.strider.json` just using the github [contents api](http://developer.github.com/v3/repos/contents/), parse it, and then proceed from there. I actually quite like this idea. This would allow for some pretty great performance gains on the docker side of things, and for any other plugins that need to be "pre-clone".
 
 ## Questions
 - Would it be useful for plugins to be able to specify themselves as "opt-in" or "opt-out"?
