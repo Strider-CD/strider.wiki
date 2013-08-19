@@ -14,9 +14,9 @@ The execution of plugin hooks needs to be order-able beyond mere phase buckets. 
 Strikethrough mean resolved
 
 - Many published plugins missing `id` field in strider.json. Fix or move to package.json section before release.
-- ~~Node.JS rules moved out of core, you must have [strider-node](https://github.com/Strider-CD/strider-node) installed.~~
+- ~~Node.JS rules moved out of core, you must have [strider-node](https://github.com/Strider-CD/strider-node) installed.~~ [Added strider-node to strider package.json -@niallo]
 - Regarding the above move out of core - if this plugin is missing, the job will hang which is useless. How do we handle missing plugins for jobs?
-- Currently saved jobs seem to just hang and never run? Tried a node.js project with strider-node installed and the 
+- Currently saved jobs seem to just hang and never run? Tried a node.js project with strider-node installed and the plugin's export function is never run. Are there some commits missing?
 
 
 ## Sidestep?
