@@ -5,9 +5,9 @@ The execution of plugin hooks needs to be order-able beyond mere phase buckets. 
 
 @peterbraden has made a lot of progress on this. To test his changes you must run the following components on the following branches:
 
-[Strider:worker-api-refactor](https://github.com/Strider-CD/strider/tree/worker-api-refactor)
-[Strider-Simple-Worker:api-refactor](https://github.com/Strider-CD/strider-simple-worker/tree/api-refactor)
-[Strider-Extension-Loader:api-refactor](https://github.com/Strider-CD/strider-extension-loader/tree/api-refactor)
+- [Strider:worker-api-refactor](https://github.com/Strider-CD/strider/tree/worker-api-refactor)
+- [Strider-Simple-Worker:api-refactor](https://github.com/Strider-CD/strider-simple-worker/tree/api-refactor)
+- [Strider-Extension-Loader:api-refactor](https://github.com/Strider-CD/strider-extension-loader/tree/api-refactor)
 
 ## Notes
 
