@@ -22,5 +22,6 @@ Other names in this space include:
 Blog posts about CI/CD
 
 - http://alexgaynor.net/2010/nov/02/continuous-integration-i-want/
+- http://blog.thinkful.com/post/52651178399/under-the-hood-at-thinkful-continuous-integration-ci
 
 TODO: compare them
