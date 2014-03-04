@@ -31,6 +31,24 @@ If your project matches the detection rules of a plugin, the associated commands
 
 ### [strider-custom](https://github.com/Strider-CD/strider-custom)
 
+This plugin allows you to run custom scripts 
+- before cloning the repo
+- after cloning before testing
+- as tests
+- as deploy
+- as cleanup
+
+Exiting any of the scripts with a non-zero value with report a failed test.  To check the return value of commands (such as other scripts) you run in the script check the $rc and exit accordingly:
+
+```
+./failingScript.sh
+rc=$?
+if [[ $rc != 0 ]] ; then
+    echo 'failingScript failed'
+    exit $rc
+fi
+```
+
 ### [strider-env](https://github.com/Strider-CD/strider-env)
 
 # Other plugins
