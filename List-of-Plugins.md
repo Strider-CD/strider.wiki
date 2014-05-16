@@ -53,6 +53,8 @@ fi
 
 # Other plugins
 
+### [strider-jshint] (https://github.com/TopTechPhoto/strider-jshint)
+
 ### [go-strider](https://github.com/Strider-CD/go-strider)
 
 ### [strider-qunit](https://github.com/Strider-CD/strider-qunit)
