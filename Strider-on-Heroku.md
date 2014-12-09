@@ -1,7 +1,7 @@
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
 To get up and running quickly on Heroku, you can simply use the button above.
-If you run into any issues, see the [wiki entry]().
+If you run into any issues, follow the instructions below.
 
 ```no-highlight
 heroku create
