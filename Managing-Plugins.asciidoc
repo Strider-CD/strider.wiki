@@ -46,6 +46,7 @@ When you're ready to publish, submit a pull request to https://github.com/Stride
 If you have any questions or need help, you can find us in irc.freenode.net #strider
 ```
 
-For more information on the internals check out the new plugin that was generated. Many features of Strider plugins are shown and well-commented. For more details about extending Strider check out [existing plugins](https://github.com/Strider-CD?query=strider-) or [strider-extension-loader][extending]
+For more information on the internals check out the new plugin that was generated. Many features of Strider plugins are shown and well-commented. For more details about extending Strider check out [existing plugins](https://github.com/Strider-CD?query=strider-) or [strider-extension-loader][extending].
+
 
 [extending]: https://github.com/Strider-CD/strider-extension-loader
