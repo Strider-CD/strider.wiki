@@ -1,8 +1,10 @@
 # Current status of Strider CD
 
+- environment
 - prepare
 - test
 - deploy
+- cleanup
 
 # Comparison to other services
 these are the configurable commands:
