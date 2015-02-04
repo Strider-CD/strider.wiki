@@ -18,6 +18,10 @@ Other names in this space include:
 - TeamCity - http://www.jetbrains.com/teamcity/
 - GitlabCI - http://gitlab.org/
 - Wercker - https://app.wercker.com/
+- Rundeck - http://rundeck.org/
+- Gocd - http://www.go.cd/
+- Stackstorm - http://stackstorm.com/
+
 
 Blog posts about CI/CD
 
