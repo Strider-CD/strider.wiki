@@ -1,4 +1,4 @@
-## On the same server
+## On the same server as Strider
 
 ### Ubuntu/Upstart/Nginx
 
