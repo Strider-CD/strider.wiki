@@ -2,7 +2,7 @@
 
 ### Ubuntu/Upstart/Nginx
 
-Use the `strider-custom` plugin. From there open the custom options and in the `deploy` section put the following:
+Use the `strider-custom` plugin. From there open the custom options and in the `Deploy` section put the following:
 
 ```bash
 sudo rm -rf /var/www/myapp.com
