@@ -13,3 +13,5 @@ sudo start myapp.com
 ```
 
 The above assumes that you have an nginx config in sites-enabled called `myapp.com` and you also have an upstart config called `myapp.com`. Your application is also copied to `/var/www/myapp.com`.
+
+_Note: Make sure that the Custom plugin is after your main application plugin in the plugins page, on the enabled side._
