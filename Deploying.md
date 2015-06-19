@@ -10,6 +10,7 @@ check_upstart_service(){
     return $?
 }
 
+# optional build/install steps might go here
 sudo rm -rf /var/www/myapp.com
 sudo cp -r $PWD /var/www/myapp.com
 
