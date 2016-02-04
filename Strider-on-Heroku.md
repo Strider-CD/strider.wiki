@@ -20,3 +20,9 @@ heroku config:add BUILDPACK_URL=https://github.com/ddollar/heroku-buildpack-mult
 ```
 
 You might also want to set `DB_URI` if using a remote mongodb instance.
+
+### Adding the first user
+
+```shell
+heroku run --app YOURAPPNAME node bin/strider addUser
+```
