@@ -69,5 +69,7 @@ fi
 
 ### [strider-android](https://github.com/crokita/strider-android)
 
+### [strider-github-oauth](https://github.com/smashwilson/strider-github-oauth)
+
 **detection rules**
 - presence of `.travis.yml`
