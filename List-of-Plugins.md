@@ -71,5 +71,7 @@ fi
 
 ### [strider-github-oauth](https://github.com/smashwilson/strider-github-oauth)
 
+### [strider-aws-codedeploy](https://github.com/flxbe/strider-aws-codedeploy)
+
 **detection rules**
 - presence of `.travis.yml`
