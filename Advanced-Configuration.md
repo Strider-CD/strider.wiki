@@ -76,11 +76,13 @@ Now let's go through this step-by-step.
 
 ### `runner`
 
-The first section is the `runner` section. Here we tell Strider what job runner to use. We can pick the *simple* runner, where the `id` is `simple-runner`, or we can use Docker (which we want) and set the `id` to `docker`.
+The first section is the `runner` section. Here we tell Strider what job runner to use. We can pick the *simple* runner, where the `id` is `simple-runner`, or we can use Docker one (which we want) and set the `id` to `docker`.
 
 > Note: If you don't specify a `runner` section at all, Strider will default to the simple runner.
 
 We can then provide additional configuration options to the runner. These are the options you would usually set on the **Runner: Docker** section of your project configuration. As seen in the example, this is the perfect place to set your Docker image.
+
+> Note: You might be inclined to attempt to use an image like `node:4` to run your jobs. However, these official images will not work with Strider, as Strider requires a certain service to run inside the image, so that Strider can run arbitrary commands inside the container.
 
 > Note: If Strider is running on **Windows**, the default Docker host setting will not work for you, as Strider will attempt to connect to a UNIX socket to connect to Docker. It is advised to run Docker in an environment where `DOCKER_HOST` is set to `tcp://localhost:2375`. Setting the host in the `strider.json` should be discouraged.
 
@@ -92,7 +94,7 @@ You'll rarely want to do this, as certain configurations are best left in the we
 Regardless of if you want this to be `true` or `false`, it is recommended to explicitly set this in your `strider.json`, as a change in the default behavior might have a major impact on your jobs!
 
 ### `plugins`
-Here you'll list all the Strider plugins you're going to use in your jobs.
+Here you'll list all the Strider plugins you're going to use in your jobs. Note that the order in which you define your plugins here, is the order in which Strider is going to process them when it processes a job.
 
 #### `id`
 Most importantly, you'll identify each plugin by the `id` value. This can be found in the plugin's `package.json` file. For example, in the [`strider` section of strider-custom](https://github.com/Strider-CD/strider-custom/blob/master/package.json#L24). Every Strider plugin has a `strider` section in their `package.json`. It's also important to note that any referenced plugin first needs to be *installed* manually through the web UI.
