@@ -4,7 +4,7 @@ Strider will work as a great CI/CD solution out of the box, but if you really wa
 In this guide, we'll cover:
 
 - getting Strider to use Docker to process jobs
-- configuring your jobs with a `strider.json` file.
+- configuring your jobs with a `strider.json` file
 - tuning Strider performance
 
 ## Docker
@@ -84,7 +84,7 @@ We can then provide additional configuration options to the runner. These are th
 
 > Note: You might be inclined to attempt to use an image like `node:4` to run your jobs. However, these official images will not work with Strider, as Strider requires a certain service to run inside the image, so that Strider can run arbitrary commands inside the container.
 
-> Note: If Strider is running on **Windows**, the default Docker host setting will not work for you, as Strider will attempt to connect to a UNIX socket to connect to Docker. It is advised to run Docker in an environment where `DOCKER_HOST` is set to `tcp://localhost:2375`. Setting the host in the `strider.json` should be discouraged.
+> Note: If Strider is running on **Windows**, the default Docker host setting will not work for you, as Strider will attempt to connect to a UNIX socket to connect to Docker. It is advised to run Strider in an environment where `DOCKER_HOST` is set to `tcp://localhost:2375`. Setting the host in the `strider.json` should be discouraged.
 
 ### `merge_plugins`
 If you set this directive to `false`, the *complete* configuration made through the web UI is discarded and *only* the configuration set through the `strider.json` is respected.
