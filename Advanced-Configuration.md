@@ -36,7 +36,7 @@ Everything that you can set through the Strider web interface can also be contro
 
 > If you're planning on using the `strider.json` approach, it is recommended to import new projects into Strider using the **custom** project type. This ensures that no default plugins are loaded, which would only interfere with your `strider.json`.
 
-Let's look at an example first:
+Let's look at a complete example first:
 ```json
 {
 	"runner": {
@@ -53,15 +53,14 @@ Let's look at an example first:
 			"showStatus": true,
 			"config": {
 				"test": "npm test",
-				"caching": "strict",
+				"caching": "none",
 				"runtime": "whatever",
-				"fork": "Node.js"
+				"fork": ""
 			}
 		},
 		{
 			"id": "custom",
 			"enabled": true,
-			"showStatus": true,
 			"config": {
 				"shell": "bash",
 				"prepare": ".scripts/prepare.sh --<%= ref.branch %>",
@@ -103,9 +102,67 @@ Most importantly, you'll identify each plugin by the `id` value. This can be fou
 I really can't see any reason to set this to anything other than `true`, but make sure to *do* that.
 
 #### `showStatus`
-> The author is not clear on the specifics of this directive. It is recommended to set it to `true`.
+> The author is not clear on the specifics of this directive. It is recommended to set it to `true` or leave it off completely.
+>
+> The setting is related to the `build-status` section in the `strider` block in a plugin's `package.json`. This lets plugins render their own "status" somewhere in the UI. It is not clear *where* though. The only plugin that makes use of this feature is `strider-node`. 
 
 #### `config`
 The configuration of each plugin is specific to the plugin itself and is highly unlikely to be documented.
 
-In the example above, we see the important directives for 2 plugins: `node` and `custom`.
+In the example above, we see the important directives for 2 plugins: `node` and `custom`. Here is what the individual settings are for:
+
+##### `node`
+- `test` Specifies the command to run during the testing phase in Strider. Set this to an empty string (or `<none>`) to disable testing.
+- `caching` How the `node_modules` should be cached. When building in a Docker container, this has no effect, so leave it as `none`.
+	- `none` No caching will be performed.
+	- `loose` Runs `npm update` and `npm prune` on every run.
+	- `strict` Any changes to your `package.json` will result in a fresh `npm install` of all dependencies.
+- `runtime` What version of NodeJS should be used to run your tests? The node plugin uses [n](https://github.com/tj/n) for version management. So any version string accepted by n, will work here. Set this to `whatever` to use the version provided by the operating system.
+- `fork` In case you want to use `io.js` you can set that here.
+
+##### `custom`
+- `shell` The shell to use. If none is provided `/bin/sh` is used on UNIX-like operating systems and `cmd` on Windows.
+   > If you're running Docker on Windows and your container is running a UNIX-like operating system, make sure to set the shell to `bash` or another fixed shell, other than `cmd`.
+- `environment`, `prepare`, `test`, `deploy`, `cleanup` Commands to run during that specific phase of the job. Commands can be simple strings, which are invoked through the shell or they can be arrays of objects, where each object has a `command` and `screen` member. In the latter case, `screen` controls what is printed in the UI. Per default, the command itself is printed.  
+  If you want to run a single command that spans multiple lines, use a single string with `\n` to separate lines.
+
+### Defaults
+Now let's look at a cleaner example, which makes use of defaults:
+```json
+{
+	"runner": {
+		"id": "docker",
+		"config": {
+			"image": "fairmanager/strider-docker-slave"
+		}
+	},
+	"merge_plugins": true,
+	"plugins": [
+		{
+			"id": "node",
+			"enabled": true
+		},
+		{
+			"id": "custom",
+			"enabled": true,
+			"config": {
+				"shell": "bash",
+				"prepare": {
+					"screen": "Preparing...",
+					"command": ".scripts/prepare.sh --<%= ref.branch %>"
+				},
+				"deploy": {
+					"screen": "Deploying...",
+					"command": ".scripts/deploy.sh --<%= ref.branch %>"
+				}
+			}
+		}
+	]
+}
+```
+This configuration would:
+- run in Docker
+- with NodeJS, whatever version is provided by the container
+- running `npm test` for testing
+- without caching `node_modules`
+- run 2 custom commands to invoke actions defined in the project code itself
