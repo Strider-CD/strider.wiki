@@ -107,7 +107,7 @@ I really can't see any reason to set this to anything other than `true`, but mak
 > The setting is related to the `build-status` section in the `strider` block in a plugin's `package.json`. This lets plugins render their own "status" somewhere in the UI. It is not clear *where* though. The only plugin that makes use of this feature is `strider-node`. 
 
 #### `config`
-The configuration of each plugin is specific to the plugin itself and is highly unlikely to be documented.
+The configuration of each plugin is specific to the plugin itself and is highly unlikely to be documented, although the settings are defined in the plugins config schema, e.g. for `strider-node` it would be [here](https://github.com/Strider-CD/strider-node/blob/master/webapp.js).
 
 In the example above, we see the important directives for 2 plugins: `node` and `custom`. Here is what the individual settings are for:
 
