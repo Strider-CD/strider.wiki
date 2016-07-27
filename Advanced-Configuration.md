@@ -166,3 +166,10 @@ This configuration would:
 - running `npm test` for testing
 - without caching `node_modules`
 - run 2 custom commands to invoke actions defined in the project code itself
+
+## Performance
+Once you have a Docker-based build system going, you can set Strider to run multiple jobs *concurrently*. This can be problematic with the simple runner, as jobs might interfere with each other, *especially* when you consider caches.
+
+All you want to do is set the environment variable `CONCURRENT_JOBS` to a value higher than 1. The number of available CPUs is usually a good value to start with.
+
+> Note that Strider will only run builds concurrently if they are for different projects or different branches. If you trigger two individual pushes to `master`, that would still cause the second job to be queued.
