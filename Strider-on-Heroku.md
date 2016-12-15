@@ -8,7 +8,7 @@ heroku create
 heroku addons:add mongolab
 heroku config:set BUILDPACK_URL=https://github.com/mbuchetics/heroku-buildpack-nodejs-grunt
 heroku config:set SERVER_NAME=https://[your-app-name].herokuapp.com
-heroku config:set DB_URI=#same value as MONGODB_URI#
+heroku config:set DB_URI=[same value as MONGODB_URI]
 git push heroku master
 heroku open
 ```
