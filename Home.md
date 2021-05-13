@@ -1,5 +1,5 @@
 #### [List of Plugins](wiki/List-of-Plugins)
-#### [Screenshots](wiki/Screenshots)
+
 
 ### QA / Testing Process
 
